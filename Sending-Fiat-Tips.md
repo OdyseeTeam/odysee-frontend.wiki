@@ -6,7 +6,15 @@ This ends up making the call in `wallet.js` at `ui/redux/actions/wallet.js:718`
 
 Currently, a creator must have a bank account added to be able to receive cash tips. A viewer must also have a card connection to be able to give a tip.
 
-To add a bank account to receive tips you can do so at 
+You can add a test bank account to receive tips at:
+http://localhost:9090/$/settings/tip_account
+You can just hit the 'Use test info' button in each instance.
+
+You can also add a card for testing at: 
+http://localhost:9090/$/settings/card
+You can use 4242 4242 4242 4242 , any valid future date for expiry, any 3 numbers for CVV
+
+This is a good test card, you can also test other scenarios (for example insufficient funds) with specific test cards at: https://stripe.com/docs/testing#declined-payments
 
 Two checks are done while giving a tip to make sure that a card and a bank account are both present, at:
 
