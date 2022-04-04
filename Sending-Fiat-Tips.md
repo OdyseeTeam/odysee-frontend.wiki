@@ -20,3 +20,5 @@ Two checks are done while giving a tip to make sure that a card and a bank accou
 
 `ui/component/walletTipAmountSelector/view.jsx:118` (checks customer's card)
 `ui/component/walletTipAmountSelector/view.jsx:140` (checks creator's bank account)
+
+A test channel that you can use to send tips to (that has a bank account added is): http://localhost:9090/@test35234:0b67b972c8e9a15ebc5fd1f316ad38460767c939?view=content
